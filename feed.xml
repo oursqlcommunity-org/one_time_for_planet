@@ -3,7 +3,18 @@
     <title>Interesting MySQL Community/Ecosystem Posts without a Blog / RSS</title>
     <link href="https://github.com/oursqlcommunity-org/one_time_for_planet"/>
     <link rel="self" href="https://raw.githubusercontent.com/oursqlcommunity-org/one_time_for_planet/refs/heads/main/feed.xml"/>
-    <updated>2026-11-18T00:00:00+00:00</updated>
+    <updated>2027-01-01T21:00:00+00:00</updated>
+    <entry>
+        <title>What did Aurora release at AWS re:Invent 2026?</title>
+        <link href="https://www.linkedin.com/pulse/what-did-aurora-release-aws-reinvent-2026-zongzhi-chen-u9qnc/"/>
+        <content type="html">Zongzhi Chen's take on Aurora's latest developments: LogSwitch, Database Cluster Groups and Data Group, with an architectural comparison to PolarDB and other database solutions.</content>
+        <id>https://www.linkedin.com/pulse/what-did-aurora-release-aws-reinvent-2026-zongzhi-chen-u9qnc/</id>
+        <updated>2026-12-28T00:00:00+00:00</updated>
+        <author>
+          <name>Zongzhi Chen</name>
+          <uri>https://www.linkedin.com/in/zongzhi-chen-35a77a40/</uri>
+        </author>
+    </entry>
     <entry>
         <title>MySQL Shorts - Episode 107 - MySQL Transactions: Maintain Data Consistency</title>
         <link href="https://www.youtube.com/watch?v=kuAAXCtNavI&amp;list=PLWx5a9Tn2EvG4C90YFJ9eU61IpALeE0SN&amp;index=2"/>
